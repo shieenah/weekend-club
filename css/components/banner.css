@@ -1,0 +1,29 @@
+.banner {
+  /* 画像を入れるまではグラデーションで仮表示 */
+  background-image:
+  linear-gradient(
+    120deg,
+    rgba(20, 45, 33, 0.8),
+    rgba(20, 45, 33, 0.2)
+  ),
+  url("../../images/background.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  padding: 150px 0;
+  color: #ffffff;
+}
+
+.banner h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  margin: 0 0 24px;
+}
+
+.banner h2 {
+  font-size: 24px;
+  font-weight: normal;
+  line-height: 1.5;
+  margin: 0 0 32px;
+}
